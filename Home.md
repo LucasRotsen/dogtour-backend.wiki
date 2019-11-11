@@ -1,4 +1,4 @@
-# Project API Documentation
+# DogTour's API Documentation
 
 ## Existing endpoints:
 
@@ -7,7 +7,7 @@
 * Get user
 * Create dog
 * Get dog
-* Get user dogs
+* Get user's dogs
 
 
 ***
@@ -70,7 +70,7 @@
 
 ***
 
->### Get user dogs
+>### Get user's dogs
 >*Url: \<hostname>:8000/api/user/<string: user_id>/dogs*
 
 >Response:
