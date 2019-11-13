@@ -80,5 +80,19 @@
  >`"sex":"<string: sex>",`\
  >`"size":"<string: size>",`\
  >`"temper":"<string: temper>"`\
+ >`}
+`
+***
+
+>### Get all users by role
+>*Url: \<hostname>:8000/api/users/<string: role>*
+
+>Response:
+
+>`"user_id:" {`\
+ >`"name":"<string: name>",`\
+ >`"email":"<string: sex>",`\
+ >`"role":"<string: size>",`\
+ >`...`\
  >`}`
 ***
