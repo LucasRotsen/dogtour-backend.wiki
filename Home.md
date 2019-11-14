@@ -95,4 +95,15 @@
  >`"role":"<string: size>",`\
  >`...`\
  >`}`
+
+***
+
+>### Rate user
+>*Url: \<hostname>:8000/api/user/rate*
+
+>Request body:
+
+>`"user_id":"<string: user_id>",`\
+>`"rating":"<string: rating { 0 =< rating =< 5}>"`
+
 ***
