@@ -124,8 +124,8 @@
 >### Get all tours by user and tour status
 >*Url: \<hostname>:8000/api/user/<string: user_id>/tours/<string: tour_status>*
 
->Request body:
+>Response:
 
->
+>![Get_Tours_By_User_and_Status](https://user-images.githubusercontent.com/32937600/69017128-9564d300-0983-11ea-866d-3524b80b8ee2.png)
 
 ***
