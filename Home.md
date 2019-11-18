@@ -117,7 +117,7 @@
 
 >Request body:
 
->
+> ![Schedule_a_Tour](https://user-images.githubusercontent.com/32937600/69017071-06f05180-0983-11ea-8ad3-6f1fa41161dc.png)
 
 ***
 
