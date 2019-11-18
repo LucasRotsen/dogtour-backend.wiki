@@ -5,10 +5,14 @@
 * Create user
 * Login user
 * Get user
+* Delete user
 * Create dog
 * Get dog
 * Get user's dogs
-
+* Get all users by role
+* Rate user
+* Schedule a tour
+* Get all tours by user and tour status
 
 ***
 
@@ -105,5 +109,23 @@
 
 >`"user_id":"<string: user_id>",`\
 >`"rating":"<string: rating { 0 =< rating =< 5}>"`
+
+***
+
+>### Schedule a tour
+>*Url: \<hostname>:8000/api/tour/schedule*
+
+>Request body:
+
+>
+
+***
+
+>### Get all tours by user and tour status
+>*Url: \<hostname>:8000/api/user/<string: user_id>/tours/<string: tour_status>*
+
+>Request body:
+
+>
 
 ***
