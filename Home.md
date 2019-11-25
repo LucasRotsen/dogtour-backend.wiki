@@ -11,8 +11,16 @@
 * Get user's dogs
 * Get all users by role
 * Rate user
+* Register user (walker) availability
+* Get user (walker) availability
 * Schedule a tour
 * Get all tours by user and tour status
+* Get all tours by user
+* Update tour status
+* Request a tour (realtime)
+* Get all requested tours
+* Confirm a tour
+
 
 ***
 
