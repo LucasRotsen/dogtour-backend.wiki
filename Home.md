@@ -93,8 +93,6 @@
 
 >Request body:
 
->![Schedule_a_Tour](https://user-images.githubusercontent.com/32937600/69017071-06f05180-0983-11ea-8ad3-6f1fa41161dc.png)
-
 >Response:
 
 ***
@@ -103,8 +101,6 @@
 >*Url: \<hostname>:8000/api/user/<string: user_id>/tours/<string: tour_status>*
 
 >Response:
-
->![Get_Tours_By_User_and_Status](https://user-images.githubusercontent.com/32937600/69017128-9564d300-0983-11ea-866d-3524b80b8ee2.png)
 
 ***
 
