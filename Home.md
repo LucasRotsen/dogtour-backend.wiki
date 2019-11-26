@@ -112,7 +112,7 @@
 ***
 
 >### Update tour status
->*Url: \<hostname>:8000/api/*
+>*Url: \<hostname>:8000/api/tour/update*
 
 >Request body:
 
@@ -121,7 +121,7 @@
 ***
 
 >### Request a tour (realtime)
->*Url: \<hostname>:8000/api/*
+>*Url: \<hostname>:8000/api/request/tour*
 
 >Request body:
 
@@ -130,14 +130,14 @@
 ***
 
 >### Get all requested tours
->*Url: \<hostname>:8000/api/*
+>*Url: \<hostname>:8000/api/tours/requested*
 
 >Response:
 
 ***
 
 >### Confirm a tour
->*Url: \<hostname>:8000/api/*
+>*Url: \<hostname>:8000/api/tour/confirm*
 
 >Request body:
 
