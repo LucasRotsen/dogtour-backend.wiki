@@ -29,7 +29,11 @@
 
 >Request body:
 
+![post_user_request](https://user-images.githubusercontent.com/32937600/69669757-3da82500-1071-11ea-835c-702944b16026.png)
+
 >Response:
+
+![post_user_response](https://user-images.githubusercontent.com/32937600/69669796-50225e80-1071-11ea-9f14-c71199cf99aa.png)
 
 ***
 
@@ -37,6 +41,8 @@
 >*Url: \<hostname>:8000/api/user/<string: user_id>*
 
 >Response:
+
+![get_user_response](https://user-images.githubusercontent.com/32937600/69669902-88c23800-1071-11ea-9f11-cf9fab414691.png)
 
 ***
 
