@@ -64,7 +64,11 @@
 
 >Request body:
 
+![post_dog_request](https://user-images.githubusercontent.com/32937600/69671324-8f9e7a00-1074-11ea-9cab-483445675323.png)
+
 >Response:
+
+![post_dog_respose](https://user-images.githubusercontent.com/32937600/69671328-93320100-1074-11ea-9fca-2be94e9d058f.png)
 
 ***
 
@@ -72,6 +76,8 @@
 >*Url: \<hostname>:8000/api/dog/<string: dog_id>*
 
 >Response:
+
+![get_dog_response](https://user-images.githubusercontent.com/32937600/69671473-e1470480-1074-11ea-9482-608f1cc9d755.png)
 
 ***
 
