@@ -107,3 +107,44 @@
 >![Get_Tours_By_User_and_Status](https://user-images.githubusercontent.com/32937600/69017128-9564d300-0983-11ea-866d-3524b80b8ee2.png)
 
 ***
+
+>### Get all tours by user
+>*Url: \<hostname>:8000/api/user/<string: user_id>/tours*
+
+>Response:
+
+***
+
+>### Update tour status
+>*Url: \<hostname>:8000/api/*
+
+>Request body:
+
+>Response:
+
+***
+
+>### Request a tour (realtime)
+>*Url: \<hostname>:8000/api/*
+
+>Request body:
+
+>Response:
+
+***
+
+>### Get all requested tours
+>*Url: \<hostname>:8000/api/*
+
+>Response:
+
+***
+
+>### Confirm a tour
+>*Url: \<hostname>:8000/api/*
+
+>Request body:
+
+>Response:
+
+***
